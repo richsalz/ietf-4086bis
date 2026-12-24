@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-22T04:54:28.664878+00:00",
+  "timestamp": "2026-12-24T04:11:31.638029+00:00",
   "repo": "richsalz/ietf-4086bis",
   "labels": [
     {
@@ -49,7 +49,40 @@
       "color": "ffffff"
     }
   ],
-  "issues": [],
+  "issues": [
+    {
+      "number": 10,
+      "id": "I_kwDOTnTNoc8AAAABrnIrrg",
+      "title": "restoring state in VM's",
+      "url": "https://github.com/richsalz/ietf-4086bis/issues/10",
+      "state": "OPEN",
+      "author": "richsalz",
+      "authorAssociation": "OWNER",
+      "assignees": [],
+      "labels": [],
+      "body": "Someone sent me email:\n\nHot off the presses:  crypto.randomBytes, randomInt, randomUUID and\ngetRandomValues continue from the saved state after a snapshot or\ncheckpoint restore, https://github.com/nodejs/node/issues/66880\n\nYou really have to pay attention to what is happening in those VM's\nand containers.  That is why Hedging Deployed Crypto is so important\n(imho).\n",
+      "createdAt": "2026-12-23T16:26:41Z",
+      "updatedAt": "2026-12-23T16:26:41Z",
+      "closedAt": null,
+      "comments": []
+    },
+    {
+      "number": 11,
+      "id": "I_kwDOTnTNoc8AAAABrn8t9w",
+      "title": "see the DISPATCH threads",
+      "url": "https://github.com/richsalz/ietf-4086bis/issues/11",
+      "state": "OPEN",
+      "author": "richsalz",
+      "authorAssociation": "OWNER",
+      "assignees": [],
+      "labels": [],
+      "body": "This draft got some discussion in dispatch, including technical content (surprise surprise). Check out\n\n`https://mailarchive.ietf.org/arch/browse/dispatch/?q=draft-rsalz-4086bis`\n",
+      "createdAt": "2026-12-23T17:02:01Z",
+      "updatedAt": "2026-12-23T17:02:01Z",
+      "closedAt": null,
+      "comments": []
+    }
+  ],
   "pulls": [
     {
       "number": 1,
